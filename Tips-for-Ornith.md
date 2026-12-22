@@ -1,0 +1,4 @@
+- **Set the sampling.** Ornith's [model card](https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B) recommends `temperature=0.6` and `top_p=0.95` for general use. If your agent sends no settings, the guard can add them: `--sampling '{"temperature":0.6,"top_p":0.95}'`. Our own test runs didn't use these settings, so we can't say yet how much they help.
+- **Explain your agent's edit format.** Put one correct example of each edit command in your agent's rules file. In our runs, Ornith lost a lot of time on edits that were slightly wrong.
+- **Ask for a test in your prompt.** The guard can only point Ornith at a failed check if there is one.
+- **Look at the result yourself.** Ornith's own tests can pass while something on screen is still wrong.
