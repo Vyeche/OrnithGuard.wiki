@@ -2,6 +2,7 @@ OrnithGuard is a small free tool for people who run Ornith as a coding agent on 
 
 - **[[Getting started]]**: run it in front of your model server.
 - **[[What it watches for]]**: every rule and its limits.
+- **[[A run step by step]]**: what the guard said in real runs, including one that failed.
 - **[[Tips for Ornith]]**: settings and habits that help.
 - **[[Questions and answers]]**
 
